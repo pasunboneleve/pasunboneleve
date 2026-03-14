@@ -1,7 +1,7 @@
 # Daniel Vianna
 
-Platform Engineer focused on building systems that are cheap to
-change.
+Platform Engineer focused on building systems that are **cheap to
+change** and **easy to operate**.
 
 I write about software architecture and the cost of change at:
 
